@@ -84,7 +84,7 @@ languages:
         - name: "Instagram (soon)"
           url: "#"
         - name: "Facebook"
-          url: "#"
+          url: "https://www.facebook.com/profile.php?id=61591332370079"
       navTitle: "Read in order"
 
 markup:
@@ -103,6 +103,10 @@ params:
   ShowPostNavLinks: true
   mainSections:
     - posts
+
+  assets:
+    theme_color: "#241A3A"
+    msapplication_TileColor: "#241A3A"
 
   # ─────────────────────────────────────────────────────────
   #  כל הטקסטים הניתנים לעריכה במקום אחד.
@@ -174,7 +178,7 @@ params:
     - name: "אינסטגרם (בקרוב)"
       url: "#"
     - name: "פייסבוק"
-      url: "#"
+      url: "https://www.facebook.com/profile.php?id=61591332370079"
 
   # כותרת סרגל הניווט
   navTitle: "קרא לפי הסדר"
