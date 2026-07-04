@@ -3,9 +3,7 @@ resources/
 .hugo_build.lock
 
 # Posts held back for gradual release — kept local, not published until ready
-content/posts/003-two-ways-to-truth.md
-content/posts/004-mathematics-discovered.md
-content/posts/005-where-laws-exist.md
-content/en/posts/003-two-ways-to-truth.md
-content/en/posts/004-mathematics-discovered.md
-content/en/posts/005-where-laws-exist.md
+content/posts/003-mathematics-discovered.md
+content/posts/004-where-laws-exist.md
+content/en/posts/003-mathematics-discovered.md
+content/en/posts/004-where-laws-exist.md
