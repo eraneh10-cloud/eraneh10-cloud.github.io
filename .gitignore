@@ -1,7 +1,3 @@
 public/
 resources/
 .hugo_build.lock
-
-# Posts held back for gradual release — kept local, not published until ready
-content/posts/004-where-laws-exist.md
-content/en/posts/004-where-laws-exist.md
