@@ -1,5 +1,5 @@
 ---
-title: "מי ברא את אלוהים?"
+title: "עקרון הסיבה המספקת (PSR)"
 date: 2026-07-20
 draft: false
 weight: 7
