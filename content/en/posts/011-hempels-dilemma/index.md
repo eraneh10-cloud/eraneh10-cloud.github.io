@@ -1,6 +1,7 @@
 ---
 title: "Hempel’s Dilemma"
-date: "2026-09-10"
+date: "2026-09-11"
+publishDate: "2026-09-10"
 draft: false
 weight: 12
 tags: ["Materialism", "Consciousness", "Philosophy"]

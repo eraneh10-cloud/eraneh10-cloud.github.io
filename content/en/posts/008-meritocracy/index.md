@@ -1,6 +1,6 @@
 ---
 title: "Meritocracy – The Word Everyone Misunderstands"
-date: "2026-09-10"
+date: "2026-09-09"
 draft: false
 weight: 9
 tags: ["Meritocracy", "Democracy", "Politics"]
