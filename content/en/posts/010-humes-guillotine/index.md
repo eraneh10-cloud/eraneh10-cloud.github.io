@@ -1,5 +1,5 @@
 ---
-title: "Morality"
+title: "Fact ≠ Value – Hume's Guillotine"
 date: "2026-09-10"
 draft: false
 weight: 11
