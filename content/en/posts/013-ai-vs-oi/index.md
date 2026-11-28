@@ -1,5 +1,5 @@
 ---
-title: "Why Artificial Intelligence Will Never Truly Surpass Humanity"
+title: "Why Artificial Intelligence Will Never Truly Surpass Human Reason"
 date: "2026-11-28"
 draft: false
 weight: 14
