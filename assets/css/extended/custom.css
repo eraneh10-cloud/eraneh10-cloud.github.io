@@ -598,3 +598,20 @@ html.ill-admin .ill-admin-bar .ill-edit {
 .post-seq-nav__link:hover .post-seq-nav__title{color:#D4AF37}
 @media(max-width:768px){.post-seq-nav{flex-direction:column;gap:1.25rem}
   .post-seq-nav__cell--next,.post-seq-nav__cell--prev{text-align:right}}
+
+/* ── ציטוטים בתוך פוסטים (מבנה דיון) – 2.12.2026, לבקשת ערן ── */
+html:has(link[rel="canonical"][href$="/posts/015-two-plus-two/"]) .post-content blockquote {
+    margin: 1.8rem 0;
+    padding: 1rem 1.3rem;
+    border: 0;
+    border-inline-start: 3px solid var(--gold);
+    background: var(--entry);
+    border-radius: 6px;
+    font-family: 'Frank Ruhl Libre', 'David Libre', serif;
+    font-size: 1.12em;
+    line-height: 1.7;
+    color: var(--primary);
+}
+html:has(link[rel="canonical"][href$="/posts/015-two-plus-two/"]) .post-content blockquote p {
+    margin: 0;
+}
